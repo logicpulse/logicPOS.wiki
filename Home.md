@@ -70,11 +70,11 @@ Open source Point of Sale Solution
 
 - Install GTK Runtime [others\windowsruntime\gtk-sharp-2.12.22.msi](https://github.com/logicpulse/logicPOS/blob/master/others/windowsruntime/gtk-sharp-2.12.22.msi?raw=true)
 	
-	- Download [Windows Runtime] (http://box.logicpulse.pt/files/private/logicpos/windowsruntime.zip)		
+	- Download [Windows Runtime](http://box.logicpulse.pt/files/private/logicpos/windowsruntime.zip)		
 	
 	- Copy `libnodoka.dll` (theme engine) to 
-		"c:\Program Files\GtkSharp\2.12\lib\gtk-2.0\2.10.0\engines\" (32bit") or
-		"c:\Program Files (x86)\GtkSharp\2.12\lib\gtk-2.0\2.10.0\engines\" (64bit)"		
+		`_"c:\Program Files\GtkSharp\2.12\lib\gtk-2.0\2.10.0\engines\" (32bit") or_`
+		`_"c:\Program Files (x86)\GtkSharp\2.12\lib\gtk-2.0\2.10.0\engines\" (64bit)"_`		
 
 - Open Visual Studio Community 2019
 
