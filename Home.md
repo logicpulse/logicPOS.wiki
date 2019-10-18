@@ -75,7 +75,7 @@ Open source Point of Sale Solution
 	- Copy `libnodoka.dll` (theme engine) to
  
 		`"c:\Program Files\GtkSharp\2.12\lib\gtk-2.0\2.10.0\engines\"` _(32bit)_ 
-or
+
 
 		`"c:\Program Files (x86)\GtkSharp\2.12\lib\gtk-2.0\2.10.0\engines\"` _(64bit)_	
 
