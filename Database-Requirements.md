@@ -8,7 +8,8 @@ To work with MySql Server or Miscrosoft SqlServer we need first to install serve
 To Work With Sqlite we dont need to install anything
 Tip
 
-Recommended data sources: Mysql and SqlServer
+_### Recommended data sources:_ 
+Mysql and SqlServer
 Configure LogicPos Database Connection
 After we choose a data store we need to configure it in application config
 
