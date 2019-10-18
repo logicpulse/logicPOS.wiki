@@ -46,6 +46,4 @@ Thermal printer
 
 - Invoice
 
-## 9 - Closing Session
-
-## 10 - Closing Day
+## 9 - Closing Session / Closing Day
