@@ -72,7 +72,7 @@ Open source Point of Sale Solution
 	
 	Read the [others\windowsruntime\README.txt](https://github.com/logicpulse/logicPOS/blob/master/others/windowsruntime/README.txt) to install `libnodoka.dll`
 
-- Open Visual Studio 2017
+- Open Visual Studio 2019
 
 	- Open Solution `logicpos.sln` or Folder Source Folder
 
