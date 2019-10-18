@@ -17,6 +17,7 @@ Open and edit config logicpos\bin\Debug\logicpos.exe.config
 ### Configure Database
 
 **## Option #1 : Mysql**
+
 To work with MySql we need to edit xpoConnectionString to connect to local or remote MySql Server Instance
 
 `<add key="databaseType" value="MySql" />`
@@ -26,12 +27,14 @@ Note
 For remote server change localhost with remote ip, for ex 192.168.1.1
 
 **## Option #2 : SqlServer**
+
 To work with SqlServer we need to edit xpoConnectionString to point to our SqlServer Server Instance
 
 `<add key="databaseType" value="MSSqlServer" />`
 `<add key="xpoConnectionString" value="XpoProvider=MSSqlServer;Data Source=SERVER\sql2008;Initial Catalog={0};User ID=sa;Password=PASSWORD;Persist Security Info=true;" />`
 
 **## Option #3 : SqlServer Express**
+
 To work with SqlServer Express we need to edit xpoConnectionString to point to our SqlServer Express Instance, the connection string is a little diferent
 
 `<add key="databaseType" value="MSSqlServer" />`
