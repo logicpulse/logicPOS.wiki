@@ -24,11 +24,11 @@ Thermal printer
 
 ### 4.1 - Issue Orders / Tickets
 
-   -- Multiple Orders / Tickets for the same Order / Account
+   - Multiple Orders / Tickets for the same Order / Account
 
-   -- Switch Tables While Pending Orders / Account
+   - Switch Tables While Pending Orders / Account
 
-   -- Switch Orders from Table to Table
+   - Switch Orders from Table to Table
 
 ## 5 - Payments
 
