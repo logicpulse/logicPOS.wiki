@@ -38,6 +38,7 @@ To work with SqlServer Express we need to edit xpoConnectionString to point to o
 `<add key="xpoConnectionString" value="XpoProvider=MSSqlServer;Data Source=.\SQLEXPRESS;Initial Catalog={0};User ID=username;Password=password;Persist Security Info=true;Integrated Security=SSPI;Pooling=false;" />`
 
 **## Option #4 : Sqlite**
+
 `<add key="databaseType" value="SQLite" />`
 `<add key="xpoConnectionString" value="XpoProvider=MonoLite;uri=file:{0}.db" />`
 
