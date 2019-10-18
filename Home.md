@@ -15,7 +15,7 @@ Open source Point of Sale Solution
 
 ## Tools/Ides
 
-- Visual Studio 2017 Community
+- Visual Studio 2019 Community
 
 ## Directory Structure
 
@@ -64,15 +64,19 @@ Open source Point of Sale Solution
 
 ## Install Development Environment
 
-- Install [.NET 4.5](https://www.microsoft.com/pt-pt/download/details.aspx?id=30653) _(If not already in system)_
+- Install [.NET 4.5](http://box.logicpulse.pt/files/private/logicpos/NDP452-KB2901907-x86-x64-AllOS-ENU.exe) _(If not already in system)_
 
 - [Install Visual Studio 2017 Community](https://www.visualstudio.com)
 
 - Install GTK Runtime [others\windowsruntime\gtk-sharp-2.12.22.msi](https://github.com/logicpulse/logicPOS/blob/master/others/windowsruntime/gtk-sharp-2.12.22.msi?raw=true)
 	
-	Read the [others\windowsruntime\README.txt](https://github.com/logicpulse/logicPOS/blob/master/others/windowsruntime/README.txt) to install `libnodoka.dll`
+	- Download [Windows Runtime] (http://box.logicpulse.pt/files/private/logicpos/windowsruntime.zip)		
+	
+	- Copy `libnodoka.dll` (theme engine) to 
+		"c:\Program Files\GtkSharp\2.12\lib\gtk-2.0\2.10.0\engines\" (32bit") or
+		"c:\Program Files (x86)\GtkSharp\2.12\lib\gtk-2.0\2.10.0\engines\" (64bit)"		
 
-- Open Visual Studio 2019
+- Open Visual Studio Community 2019
 
 	- Open Solution `logicpos.sln` or Folder Source Folder
 
@@ -85,3 +89,60 @@ Open source Point of Sale Solution
 	- Set application settings on App.config
 
 	- Run **logicpos** project
+	
+## Database Requirements
+
+To work with LogicPos we need a data store, currently we can use MySql Server, Miscrosoft SqlServer or Sqlite, bu technically we can use any data source comopatible with eXpressPersistent Objects™ (XPO)
+
+**> _Note_**
+
+To work with MySql Server or Miscrosoft SqlServer we need first to install server
+To Work With Sqlite we dont need to install anything
+Tip
+
+_### Recommended data sources:_ 
+`Mysql` and `SqlServer`
+Configure LogicPos Database Connection
+After we choose a data store we need to configure it in application config
+
+Open and edit config logicpos\bin\Debug\logicpos.exe.config
+
+### Configure Database
+
+**## Option #1 : Mysql**
+
+To work with MySql we need to edit xpoConnectionString to connect to local or remote MySql Server Instance
+
+`<add key="databaseType" value="MySql" />`
+
+`<add key="xpoConnectionString" value="XpoProvider=MySql;server=localhost;database={0};user id=root;password=PASSWORD;persist security info=true;CharSet=utf8;" />`
+
+Note
+For remote server change localhost with remote ip, for ex 192.168.1.1
+
+**## Option #2 : SqlServer**
+
+To work with SqlServer we need to edit xpoConnectionString to point to our SqlServer Server Instance
+
+`<add key="databaseType" value="MSSqlServer" />`
+
+`<add key="xpoConnectionString" value="XpoProvider=MSSqlServer;Data Source=SERVER\sql2008;Initial Catalog={0};User ID=sa;Password=PASSWORD;Persist Security Info=true;" />`
+
+**## Option #3 : SqlServer Express**
+
+To work with SqlServer Express we need to edit xpoConnectionString to point to our SqlServer Express Instance, the connection string is a little diferent
+
+`<add key="databaseType" value="MSSqlServer" />`
+
+`<add key="xpoConnectionString" value="XpoProvider=MSSqlServer;Data Source=.\SQLEXPRESS;Initial Catalog={0};User ID=username;Password=password;Persist Security Info=true;Integrated Security=SSPI;Pooling=false;" />`
+
+**## Option #4 : Sqlite**
+
+`<add key="databaseType" value="SQLite" />`
+
+`<add key="xpoConnectionString" value="XpoProvider=MonoLite;uri=file:{0}.db" />`
+
+**Notes**
+_Dont forget to change user id, password according your needs._
+
+
