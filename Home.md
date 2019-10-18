@@ -148,4 +148,6 @@ To work with SqlServer Express we need to edit xpoConnectionString to point to o
 **Notes**
 _Dont forget to change user id, password according your needs._
 
+### [First Use Basic Flow](https://github.com/logicpulse/logicPOS/wiki/First-Use-Basic-Flow)
+
 
