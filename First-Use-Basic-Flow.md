@@ -1,6 +1,6 @@
 **# First Use Basic Flow**
 
-1) Configure Printer
+## 1) Configure Printer
 
 1.1) Create ex. Printer
 Thermal printer
@@ -8,11 +8,11 @@ Thermal printer
 
 1.2) Assign Printer to Terminal
 
-2) Open Fiscal Year
+## 2) Open Fiscal Year
 
 2.1) Opening Fiscal Year
 
-3) Open Day / Cash
+## 3) Open Day / Cash
 
 4.1) Open Day
 
@@ -20,7 +20,7 @@ Thermal printer
 
 4.3) Check In and Check Out
 
-4) Tables / Tickets
+## 4) Tables / Tickets
 
 5.1) Issue Orders / Tickets
 
@@ -30,7 +30,7 @@ Thermal printer
 
 5.3) Switch Orders from Table to Table
 
-5) Payments
+## 5) Payments
 
 6.1) Change Customer
 
@@ -38,16 +38,16 @@ Thermal printer
 
 6.3) Issue a Current Account Entry
 
-6) Checking Account
+## 6) Checking Account
 
 7.1) Settle Current Account Entries
 
-7) Reprinting Documents
+## 7) Reprinting Documents
 
-8) Issue Tax Documents
+## 8) Issue Tax Documents
 
 8.1) Invoice
 
-9) Closing Session
+## 9) Closing Session
 
-10) Closing Day
+## 10) Closing Day
