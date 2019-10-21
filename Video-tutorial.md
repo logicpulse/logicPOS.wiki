@@ -1,4 +1,6 @@
-# Instalação do LogicPos v1.0
+# Videos de tutorial
+
+## Instalação do LogicPos v1.0
 
 ### Como instalar o LogicPos no sistema operativo Windows
 
@@ -6,19 +8,9 @@
 
 ### Como instalar o LogicPos no sistema operativo Linux
 
-- Este video mostra passo-a-passo como instalar o Software LogicPos no sistema operativo Linux (Ubuntu * requer uma ligação á internet)
+- Este video mostra passo-a-passo como instalar o Software LogicPos no sistema operativo Linux (Ubuntu * requer uma ligação á Internet)
 
-# Primeira utilização do LogicPos v1.0 - Modo Restauração (Restauração e Café)
-
-### Como proceder na primeira utilização do logicPos
-
-- Este video mostra passo-a-passo como funciona, e como deve proceder na primeira utilização do logicPos (Modo Restauração).
-
-### Como fazer um pedido no logicPos
-
-- Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
-
-# Primeira utilização do LogicPos v1.0 - Modo Retalho (Pádaria, Loja de Roupa, Talho, Loja de hardware, Peixaria, Sapataria)
+## Primeira utilização do LogicPos v1.0 - Modo Restauração (Restauração e Café)
 
 ### Como proceder na primeira utilização do logicPos
 
@@ -28,7 +20,7 @@
 
 - Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
 
-# Primeira utilização do LogicPos v1.0 - Modo Retalho Fatura Simplificada
+## Primeira utilização do LogicPos v1.0 - Modo Retalho (Padaria, Loja de Roupa, Talho, Loja de hardware, Peixaria, Sapataria)
 
 ### Como proceder na primeira utilização do logicPos
 
@@ -38,15 +30,25 @@
 
 - Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
 
-# Utilização do LogicPos v1.0 - Funcionalidades Comuns
+## Primeira utilização do LogicPos v1.0 - Modo Retalho Fatura Simplificada
+
+### Como proceder na primeira utilização do logicPos
+
+- Este video mostra passo-a-passo como funciona, e como deve proceder na primeira utilização do logicPos (Modo Restauração).
+
+### Como fazer um pedido no logicPos
+
+- Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
+
+## Utilização do LogicPos v1.0 - Funcionalidades Comuns
 
 ### BackOffice - O que pode configurar**
 
-- Este video mostra todas as configurações possiveis que pode fazer no BackOffice da aplicação.
+- Este video mostra todas as configurações possíveis que pode fazer no BackOffice da aplicação.
 
 ### BackOffice - Artigos e Clientes**
 
-- Este video mostra como pode adicionar/editar famílias/sub-familias/artigos e Clientes no backoffice da aplicação.
+- Este video mostra como pode adicionar/editar famílias/sub-famílias/artigos e Clientes no backoffice da aplicação.
 - Este video mostra como fazer exportação/importação de artigos e clientes no LogicPos.
 
 ### Consultas
