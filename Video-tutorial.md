@@ -28,7 +28,7 @@
 
 - Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
 
-## Primeira utilização do LogicPos v1.0 - Modo Retalho Fatura Simplificada
+## Primeira utilização do LogicPos v1.0 - Modo Fatura Simplificada
 
 ### Como proceder na primeira utilização do logicPos
 
