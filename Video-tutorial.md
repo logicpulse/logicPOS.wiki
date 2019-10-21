@@ -42,11 +42,11 @@
 
 ## Utilização do LogicPos v1.0 - Funcionalidades Comuns
 
-### BackOffice - O que pode configurar**
+### BackOffice - O que pode configurar
 
 - Este video mostra todas as configurações possíveis que pode fazer no BackOffice da aplicação.
 
-### BackOffice - Artigos e Clientes**
+### BackOffice - Artigos e Clientes
 
 - Este video mostra como pode adicionar/editar famílias/sub-famílias/artigos e Clientes no backoffice da aplicação.
 - Este video mostra como fazer exportação/importação de artigos e clientes no LogicPos.
