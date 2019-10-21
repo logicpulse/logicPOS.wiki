@@ -1,5 +1,3 @@
-# Videos de tutorial
-
 ## Instalação do LogicPos v1.0
 
 ### Como instalar o LogicPos no sistema operativo Windows
