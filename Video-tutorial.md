@@ -8,6 +8,7 @@
 
 - Este video mostra passo-a-passo como instalar o Software LogicPos no sistema operativo Linux (Ubuntu * requer uma ligação á Internet)
 
+
 ## Primeira utilização do LogicPos v1.0 - Modo Restauração (Restauração e Café)
 
 ### Como proceder na primeira utilização do logicPos
@@ -17,6 +18,7 @@
 ### Como fazer um pedido no logicPos
 
 - Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
+
 
 ## Primeira utilização do LogicPos v1.0 - Modo Retalho (Padaria, Loja de Roupa, Talho, Loja de hardware, Peixaria, Sapataria)
 
@@ -28,6 +30,7 @@
 
 - Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
 
+
 ## Primeira utilização do LogicPos v1.0 - Modo Fatura Simplificada
 
 ### Como proceder na primeira utilização do logicPos
@@ -37,6 +40,7 @@
 ### Como fazer um pedido no logicPos
 
 - Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
+
 
 ## Utilização do LogicPos v1.0 - Funcionalidades Comuns
 
