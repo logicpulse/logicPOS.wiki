@@ -1,6 +1,6 @@
-### Instalação do LogicPos v1.0
+# Instalação do LogicPos v1.0
 
-**## Como instalar o LogicPos no sistem operativo Windows**
+## Como instalar o LogicPos no sistem operativo Windows
 
 - Este video mostra passo-a-passo como instalar o Software LogicPos no sistema operativo Windows (Windows 7 ou superior)
 
