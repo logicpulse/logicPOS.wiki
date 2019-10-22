@@ -24,22 +24,22 @@
 
 ### Como proceder na primeira utilização do logicPos
 
-- Este video mostra passo-a-passo como funciona, e como deve proceder na primeira utilização do logicPos (Modo Restauração).
+- Este video mostra passo-a-passo como funciona, e como deve proceder na primeira utilização do logicPos.
 
 ### Como fazer um pedido no logicPos
 
-- Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
+- Este video mostra o fluxo de como fazer um pedido completo no logicPos.
 
 
 ## Primeira utilização do LogicPos v1.0 - Modo Fatura Simplificada
 
 ### Como proceder na primeira utilização do logicPos
 
-- Este video mostra passo-a-passo como funciona, e como deve proceder na primeira utilização do logicPos (Modo Restauração).
+- Este video mostra passo-a-passo como funciona, e como deve proceder na primeira utilização do logicPos.
 
-### Como fazer um pedido no logicPos
+### Como fazer um documento no logicPos
 
-- Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
+- Este video mostra o fluxo de como fazer um documento completo no logicPos.
 
 
 ## Utilização do LogicPos v1.0 - Funcionalidades Comuns
