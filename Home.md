@@ -150,4 +150,10 @@ _Dont forget to change user id, password according your needs._
 
 ### [First Use Basic Flow](https://github.com/logicpulse/logicPOS/wiki/First-Use-Basic-Flow)
 
+## Manuals
+
+- [Portuguese](http://help.logic-pos.com/pt/)
+- [English](http://help.logic-pos.com/en/)
+
+
 
