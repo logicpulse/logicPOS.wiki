@@ -1,6 +1,13 @@
-# LogicPOS OpenSource
+# [LogicPOS OpenSource](https://logic-pos.com/)
 
 Open source Point of Sale Solution
+
+## Manual
+
+- [Portuguese](http://help.logic-pos.com/)
+- [English](http://help.logic-pos.com/en/)
+
+### PDF - [Portuguese](https://bit.ly/2WcF1wN) / [English](https://bit.ly/348hxvz)
 
 ## TechStack
 
