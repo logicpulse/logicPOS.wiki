@@ -21,7 +21,7 @@
 
 ## Primeira utilização do LogicPos v1.0 - Modo Fatura Simplificada
 
-### (Como proceder na primeira utilização do logicPos)[https://youtu.be/yGmyZy7TwjU?t=155]
+### [Como proceder na primeira utilização do logicPos](https://youtu.be/yGmyZy7TwjU?t=155)
 
 - Este video mostra passo-a-passo como funciona, e como deve proceder na primeira utilização do logicPos.
 
