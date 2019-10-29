@@ -8,8 +8,7 @@
 
 - Este video mostra passo-a-passo como instalar o Software LogicPos no sistema operativo Linux (Ubuntu * requer uma ligação á Internet)
 
-
-## Primeira utilização do LogicPos v1.0 - Modo Restauração (Restauração e Café)
+## LogicPos v1.0 - Modo Restauração (Restauração e Café)
 
 ### [Como proceder na primeira utilização do logicPos](https://youtu.be/yGmyZy7TwjU) 
 
@@ -19,17 +18,14 @@
 
 - Este video mostra o fluxo de como fazer um pedido completo no logicPos (Modo Restauração).
 
-## Primeira utilização do LogicPos v1.0 - Modo Fatura Simplificada
-
-### [Como proceder na primeira utilização do logicPos](https://youtu.be/yGmyZy7TwjU?t=155)
-
-- Este video mostra passo-a-passo como funciona, e como deve proceder na primeira utilização do logicPos.
-
 ### [Como fazer um documento no logicPos](https://youtu.be/yGmyZy7TwjU?t=1236)
 
 - Este video mostra o fluxo de como fazer um documento completo no logicPos.
 
 ## Utilização do LogicPos v1.0 - Funcionalidades Comuns
+### [Como Abrir o Ano Fiscal e configurar o(s) Terminal(ais)](https://youtu.be/yGmyZy7TwjU?t=155)
+
+- Este video mostra passo-a-passo como proceder na abertura do ano fiscal e configuração dos terminais associados.
 
 ### [BackOffice - O que pode configurar](https://youtu.be/yGmyZy7TwjU?t=211)
 
