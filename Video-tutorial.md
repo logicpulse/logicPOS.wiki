@@ -34,6 +34,9 @@
 ### [BackOffice - Artigos e Clientes](https://youtu.be/yGmyZy7TwjU?t=261)
 
 - Este video mostra como pode adicionar/editar famílias/sub-famílias/artigos e Clientes no backoffice da aplicação.
+
+### [BackOffice - Importação e Exportação](https://youtu.be/yGmyZy7TwjU?t=563)
+
 - Este video mostra como fazer exportação/importação de artigos e clientes no LogicPos.
 
 ### [Consultas](https://youtu.be/yGmyZy7TwjU?t=1125)
