@@ -22,7 +22,7 @@
 
 - Este video mostra o fluxo de como fazer um documento completo no logicPos.
 
-## Utilização do LogicPos v1.0 - Funcionalidades Comuns
+## Funcionalidades Comuns
 ### [Como Abrir o Ano Fiscal e configurar o(s) Terminal(ais)](https://youtu.be/yGmyZy7TwjU?t=155)
 
 - Este video mostra passo-a-passo como proceder na abertura do ano fiscal e configuração dos terminais associados.
